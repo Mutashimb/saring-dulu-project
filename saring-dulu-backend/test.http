@@ -1,0 +1,6 @@
+POST http://127.0.0.1:5000/analyze
+Content-Type: application/json
+
+{
+  "text_to_analyze": "🚨🚨 INFO PENTING DARI GRUP DOKTER JEPANG 🚨🚨\n\nTOLONG JANGAN DIABAIKAN!! JANGAN PERNAH memanaskan ulang nasi sisa kemarin di MAGIC JAR atau MICROWAVE. Ternyata, proses pemanasan ulang ini menghasilkan zat arsenik tersembunyi yang bisa memicu KANKER HATI dan GAGAL GINJAL secara diam-diam!! 😱\n\nSeorang profesor dari Tokyo University sudah membuktikannya, tapi temuannya sengaja ditutup-tutupi oleh perusahaan elektronik besar.\n\nDemi kesehatan keluarga kita, masaklah nasi secukupnya. Bagikan info berharga ini ke semua grup yang kamu punya. JANGAN SAMPAI INFO INI BERHENTI DI TANGAN ANDA!"
+}

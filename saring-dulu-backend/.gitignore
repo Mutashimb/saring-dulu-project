@@ -1,0 +1,10 @@
+# Mengabaikan file environment yang berisi API Key
+.env
+
+# Mengabaikan folder cache Python
+__pycache__/
+*.pyc
+
+# Mengabaikan folder virtual environment Python jika ada
+.venv
+venv/
